@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#090b12">
+<title>SYCO UNIVERSAL GOD SENSI AI</title>
+<style>
+:root{--bg:#090b12;--panel:#121725;--panel2:#171f30;--red:#ff3b55;--orange:#ff8a3d;--text:#f4f6fb;--muted:#9ba7bc;--line:#29344a;--green:#54d6a0}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 85% 0%,#351421 0,transparent 34%),var(--bg);color:var(--text);font:15px/1.5 system-ui,-apple-system,Segoe UI,Roboto,Arial}
+main{max-width:850px;margin:auto;padding:22px 15px 50px}.hero{padding:25px 20px;border:1px solid #583044;border-radius:20px;background:linear-gradient(135deg,#201321,#111827 65%);box-shadow:0 15px 45px #0007}
+.kicker{color:#ff8a9a;font-weight:800;letter-spacing:2px;font-size:11px}.hero h1{font-size:clamp(25px,6vw,40px);line-height:1.08;margin:8px 0}.hero p{color:var(--muted);margin:8px 0 0}.tag{display:inline-block;margin-top:15px;padding:5px 10px;border-radius:20px;background:#39202b;color:#ffb3bf;font-size:12px;font-weight:700}
+.card{margin-top:17px;padding:19px;border:1px solid var(--line);border-radius:17px;background:linear-gradient(180deg,var(--panel),#0f1420)}
+h2{font-size:18px;margin:0 0 4px}.sub{color:var(--muted);font-size:13px;margin:0 0 16px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.field{display:flex;flex-direction:column;gap:6px}.field.full{grid-column:1/-1}label{font-size:12px;color:#c5cede;font-weight:700}
+input,select{width:100%;min-height:43px;border:1px solid #34415a;border-radius:10px;background:#0b111d;color:var(--text);padding:10px 11px;font:inherit;outline:none}
+input:focus,select:focus{border-color:var(--red);box-shadow:0 0 0 3px #ff3b5520}
+button{border:0;border-radius:11px;padding:12px 16px;font-weight:800;font-size:14px;cursor:pointer}
+.primary{width:100%;margin-top:17px;color:#fff;background:linear-gradient(90deg,#e52c4c,#ff7540)}
+.secondary{background:#222d40;color:#e9efff}.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
+.note{padding:11px 12px;border-left:3px solid var(--orange);background:#251c1a;color:#e7c9b6;border-radius:8px;font-size:12px;margin-top:14px}
+.hidden{display:none}.results{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:15px}
+.stat{background:var(--panel2);border:1px solid var(--line);padding:13px;border-radius:12px}.stat span{display:block;color:var(--muted);font-size:11px}.stat strong{font-size:24px;color:#ff8797}
+table{width:100%;border-collapse:collapse;margin-top:12px;font-size:14px}td,th{padding:10px 8px;border-bottom:1px solid var(--line);text-align:left}th{color:#aab6ca;font-size:11px;text-transform:uppercase}
+.status{color:var(--green);font-size:12px;font-weight:700}.foot{color:#8591a7;font-size:11px;text-align:center;margin-top:22px}
+@media(max-width:560px){.grid{grid-template-columns:1fr}.field.full{grid-column:auto}.results{grid-template-columns:1fr 1fr}.card{padding:15px}}
+</style>
+</head>
+<body>
+<main>
+<header class="hero">
+  <div class="kicker">SYCO GAMING LAB • UNIVERSAL EDITION</div>
+  <h1>SYCO UNIVERSAL<br>GOD SENSI AI</h1>
+  <p>Universal Free Fire sensitivity planner — device details first, gameplay details second, settings only after both are complete.</p>
+  <span class="tag">BRAZILIAN FREESTYLE • CUSTOM PROFILE</span>
+</header>
+
+<section class="card">
+  <h2>01 — Device information</h2>
+  <p class="sub">Enter what you know. Never guess unknown hardware specifications.</p>
+  <div class="grid">
+    <div class="field"><label for="brand">Phone brand</label><input id="brand" placeholder="e.g. Infinix" required></div>
+    <div class="field"><label for="model">Phone model</label><input id="model" placeholder="e.g. Note 50 Pro" required></div>
+    <div class="field"><label for="ram">RAM</label><select id="ram"><option value="">Select</option><option>2 GB</option><option>3 GB</option><option>4 GB</option><option>6 GB</option><option>8 GB</option><option>12 GB</option><option>16 GB</option><option>Unknown</option></select></div>
+    <div class="field"><label for="storage">Storage</label><select id="storage"><option value="">Select</option><option>32 GB</option><option>64 GB</option><option>128 GB</option><option>256 GB</option><option>512 GB</option><option>Unknown</option></select></div>
+    <div class="field"><label for="android">Android version</label><input id="android" placeholder="e.g. Android 16 / Unknown"></div>
+    <div class="field"><label for="chip">Chipset</label><input id="chip" placeholder="Enter chipset or Unknown"></div>
+    <div class="field"><label for="hz">Display refresh rate</label><select id="hz"><option value="">Select</option><option>60 Hz</option><option>90 Hz</option><option>120 Hz</option><option>144 Hz</option><option>165 Hz</option><option>Unknown</option></select></div>
+    <div class="field"><label for="fps">Actual in-game FPS</label><select id="fps"><option value="">Select</option><option>30 FPS</option><option>40 FPS</option><option>60 FPS</option><option>90 FPS</option><option>120 FPS</option><option>Unknown</option></select></div>
+    <div class="field full"><label for="ff">Free Fire version / update</label><input id="ff" placeholder="e.g. OB update number or Unknown" required></div>
+  </div>
+</section>
+
+<section class="card">
+  <h2>02 — Gameplay information</h2>
+  <p class="sub">Choose your actual playing style so the profile can be adjusted sensibly.</p>
+  <div class="grid">
+    <div class="field"><label for="fingers">Finger setup</label><select id="fingers"><option value="">Select</option><option>2 fingers</option><option>3 fingers</option><option>4 fingers</option><option>5 fingers</option><option>6 fingers</option></select></div>
+    <div class="field"><label for="sleeve">Finger sleeve</label><select id="sleeve"><option value="">Select</option><option>No Sleeve</option><option>With Sleeve</option></select></div>
+    <div class="field"><label for="style">Gameplay style</label><select id="style"><option value="">Select</option><option>Aggressive Rush</option><option>Balanced</option><option>Defensive</option><option>Long Range</option></select></div>
+    <div class="field"><label for="drag">Drag type</label><select id="drag"><option value="">Select</option><option>Short Drag</option><option>Long Drag</option><option>Both Short + Long</option></select></div>
+    <div class="field"><label for="aim">Aim method</label><select id="aim"><option value="">Select</option><option>Drag</option><option>One Tap</option><option>Both Drag + One Tap</option></select></div>
+    <div class="field"><label for="graphics">Graphics setting</label><select id="graphics"><option value="">Select</option><option>Smooth</option><option>Standard</option><option>High</option><option>Custom</option></select></div>
+    <div class="field"><label for="guns">Main weapons</label><select id="guns"><option value="">Select</option><option>All Guns</option><option>SMG (UMP / MP40)</option><option>Shotgun</option><option>AR</option><option>Sniper</option></select></div>
+    <div class="field"><label for="recoil">Current recoil</label><select id="recoil"><option value="">Select</option><option>Low</option><option>Medium</option><option>High</option></select></div>
+    <div class="field full"><label for="problem">Main aim problem</label><select id="problem"><option value="">Select</option><option>No problem</option><option>Aim goes above head</option><option>Aim stays on body</option><option>Unstable drag</option><option>Recoil feels high</option><option>Inconsistent one-tap</option></select></div>
+  </div>
+  <button class="primary" onclick="generate()">GENERATE MY CUSTOM SENSI</button>
+  <div class="note">This is a settings planner, not a hack or game modification. Sensitivity, DPI and fire-button suggestions are starting points; no setting can guarantee headshots or zero recoil. DPI means Android display scaling, so change it carefully and keep your original value noted.</div>
+</section>
+
+<section class="card hidden" id="output">
+  <h2>Your SYCO custom profile</h2>
+  <p class="sub"><span class="status">✓ Both sections completed</span> • Test in Training Ground and adjust gradually.</p>
+  <div class="results">
+    <div class="stat"><span>Suggested DPI starting point</span><strong id="dpi">—</strong></div>
+    <div class="stat"><span>Fire button size</span><strong id="fire">—</strong></div>
+  </div>
+  <table>
+    <thead><tr><th>Setting</th><th>Suggested value</th></tr></thead>
+    <tbody id="sensRows"></tbody>
+  </table>
+  <p class="sub" id="reason" style="margin-top:12px"></p>
+  <div class="actions">
+    <button class="secondary" onclick="window.print()">Save / Print profile</button>
+    <button class="secondary" onclick="copyProfile()">Copy profile</button>
+  </div>
+  <p class="sub" id="copied" aria-live="polite"></p>
+</section>
+<p class="foot">SYCO UNIVERSAL GOD SENSI AI • Community-made demo • No account or personal data collection</p>
+</main>
+<script>
+const $ = id => document.getElementById(id);
+function generate(){
+ const required=['brand','model','ram','storage','android','chip','hz','fps','ff','fingers','sleeve','style','drag','aim','graphics','guns','recoil','problem'];
+ const missing=required.filter(id=>!$(id).value.trim());
+ if(missing.length){alert('Complete both sections first. Missing fields: '+missing.length+'. If you do not know a device specification, choose or type “Unknown”.');$(missing[0]).focus();return;}
+ const fingers=parseInt($('fingers').value)||3;
+ const style=$('style').value, drag=$('drag').value, aim=$('aim').value, problem=$('problem').value, recoil=$('recoil').value;
+ let general=165, red=158, x2=150, x4=135, sniper=85, free=120;
+ if(fingers<=2){general-=7;red-=5;x2-=5}
+ if(fingers>=4){general+=3;red+=2}
+ if(style==='Aggressive Rush'){general+=5;red+=4;x2+=2}
+ if(style==='Defensive'||style==='Long Range'){general-=8;red-=5;x2-=5;x4-=5;sniper-=5}
+ if(drag==='Short Drag'){general-=5;red-=4}
+ if(drag==='Long Drag'){general+=3;red+=2}
+ if(problem==='Aim goes above head'){general-=9;red-=10;x2-=7}
+ if(problem==='Aim stays on body'){general+=7;red+=8;x2+=5}
+ if(problem==='Unstable drag'){general-=6;red-=5}
+ if(problem==='Recoil feels high'||recoil==='High'){x2-=7;x4-=10}
+ if(aim==='One Tap'){red+=3;sniper+=3}
+ const clamp=n=>Math.max(0,Math.min(200,Math.round(n)));
+ const ram=$('ram').value;
+ let dpi=420;
+ if(ram==='2 GB'||ram==='3 GB'||ram==='4 GB')dpi=380;
+ if(ram==='6 GB')dpi=400;
+ if(ram==='8 GB'||ram==='12 GB'||ram==='16 GB')dpi=420;
+ if(fingers<=2)dpi-=15;
+ if(problem==='Aim goes above head')dpi-=15;
+ if(problem==='Aim stays on body')dpi+=10;
+ let fire=49;
+ if(fingers<=2)fire=52;
+ if(fingers>=4)fire=46;
+ if(drag==='Short Drag')fire+=2;
+ if(problem==='Aim goes above head')fire-=2;
+ if(problem==='Aim stays on body')fire+=2;
+ dpi=Math.max(320,Math.min(520,dpi));fire=Math.max(40,Math.min(60,fire));
+ $('dpi').textContent=dpi;$('fire').textContent=fire+'%';
+ const rows=[['General',general],['Red Dot',red],['2X Scope',x2],['4X Scope',x4],['Sniper Scope',sniper],['Free Look',free]];
+ $('sensRows').innerHTML=rows.map(([n,v])=>`<tr><td>${n}</td><td><b>${clamp(v)}</b> / 200</td></tr>`).join('');
+ $('reason').textContent=`Profile for ${$('brand').value} ${$('model').value} • ${fingers}-finger setup • ${style}. These are estimated starting values, not verified device measurements. Display refresh rate (${ $('hz').value }) and actual game FPS (${ $('fps').value }) are treated separately.`;
+ $('output').classList.remove('hidden');$('output').scrollIntoView({behavior:'smooth'});
+}
+function copyProfile(){
+ const lines=[`SYCO CUSTOM PROFILE — ${$('brand').value} ${$('model').value}`,`DPI: ${$('dpi').textContent}`,`Fire Button: ${$('fire').textContent}`,...[...$('sensRows').rows].map(r=>`${r.cells[0].textContent}: ${r.cells[1].textContent}`)];
+ const txt=lines.join('\n');
+ if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(txt).then(()=>$('copied').textContent='Profile copied.').catch(()=>$('copied').textContent='Copy is unavailable in this browser; use Save / Print.');}
+ else $('copied').textContent='Copy is unavailable in this browser; use Save / Print.';
+}
+</script>
+</body>
+</html>
